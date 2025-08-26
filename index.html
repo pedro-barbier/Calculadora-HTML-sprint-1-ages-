@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>Calculadora AGES</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/11456d506c.js" crossorigin="anonymous"></script>
+</head>
+
+<body onload="keyboardInput()">
+    <div class="calculator">
+        <input id="displaycalc" disabled>
+        <input id="displayresult" disabled>
+        <div class="buttons">
+            <button onclick="clearDisplay()" class="operator">C</button>
+            <button onclick="deleteResult()">CE</button>
+            <button onclick="deleteLast()"><i class='fas fa-backspace'></i></button>
+            <button onclick="appendToDisplay('%')" class="operator"><i class='fas fa-percentage'></i></button>
+            <button onclick="appendToDisplay('/')" class="operator"><i class='fas fa-divide'></i></button>
+            <button onclick="appendToDisplay('pow')" class="operator">xʸ</button>
+            <button onclick="appendToDisplay('7')">7</button>
+            <button onclick="appendToDisplay('8')">8</button>
+            <button onclick="appendToDisplay('9')">9</button>
+            <button onclick="appendToDisplay('*')" class="operator"><i class='fas fa-times'></i></button>
+            <button onclick="appendToDisplay('sqrt')" class="operator">√</button>
+            <button onclick="appendToDisplay('4')">4</button>
+            <button onclick="appendToDisplay('5')">5</button>
+            <button onclick="appendToDisplay('6')">6</button>
+            <button onclick="appendToDisplay('-')" class="operator"><i class="fas fa-minus"></i></button>
+            <button onclick="appendToDisplay('log')" class="operator">log</button>
+            <button onclick="appendToDisplay('1')">1</button>
+            <button onclick="appendToDisplay('2')">2</button>
+            <button onclick="appendToDisplay('3')">3</button>
+            <button onclick="appendToDisplay('+')" class="operator"><i class="fas fa-plus"></i></button>
+            <button onclick="appendToDisplay('(')">(</button>
+            <button onclick="appendToDisplay(')')">)</button>
+            <button onclick="appendToDisplay('0')" class="zero">0</button>
+            <button onclick="appendToDisplay('.')">,</button>
+            <button onclick="calculateResult()" class="equal"><i class="fas fa-equals"></i></button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
